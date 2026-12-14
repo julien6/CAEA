@@ -1,6 +1,6 @@
 # CAEA — Cooperative Active Evidence Acquisition
 
-This is the anonymous research artifact accompanying **“Following Leads in Budgeted Multi-Agent Investigation.”**
+This is the research artifact accompanying **“Following Leads in Budgeted Multi-Agent Investigation.”**
 The artifact provides the implementation, configurations, recorded observations,
 results, external tasks and reproduction details. The self-contained manuscript is supplied through the submission system; no
 auxiliary document is required to assess its contribution. `paper/`
@@ -16,10 +16,6 @@ and author working documents are intentionally excluded from this repository.
    replay or rerun the artifact. Recorded-response replay requires no LLM inference.
 4. See [data and provenance](docs/DATA.md) for the export format, anonymization,
    corpus and model identifiers, and the distinction between current and historical runs.
-
-The anonymous access URL is
-[anonymous.4open.science/r/CAEA-F04A](https://anonymous.4open.science/r/CAEA-F04A).
-
 
 ## What CAEA does
 
